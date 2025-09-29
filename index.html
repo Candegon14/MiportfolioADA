@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfolio-de-cande</title>
+    
+    <!-- LINK A CSS -->
+    <link rel="stylesheet" href="styles/styles.css">
+    
+    <!-- LINK A GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- LINK A FAVICON -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Enlace a Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!--HEADER-->
+    <header class="header">
+  <nav class="nav">
+    <!-- Checkbox que controla el menú -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+
+    <!-- Botón hamburguesa -->
+    <label for="menu-toggle" class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Links de navegación -->
+    <div class="nav-links-container">
+      <a href="#hola" class="nav-link"><i class="fas fa-house"></i><span class="nav-link-text">Sobre mi</span></a>
+      <a href="#conocimientos" class="nav-link"><i class="fas fa-book-open"></i><span class="nav-link-text">Habilidades</span></a>
+      <a href="#proyectos" class="nav-link"><i class="fas fa-briefcase"></i><span class="nav-link-text">Proyectos</span></a>
+      <a href="#contacto" class="nav-link"><i class="fas fa-envelope"></i><span class="nav-link-text">Contacto</span></a>
+    </div>
+
+    <!-- Switch de tema -->
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox">
+    <label for="theme-toggle" class="theme-toggle-button">
+      <i class="fas fa-sun"></i>
+      <i class="fas fa-moon"></i>
+    </label>
+  </nav>
+</header>
+
+    <main>
+        <!-- SOBRE MI -->
+        <section id="hola" class="section hero">
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <h1>👋¡Hola! Soy Candela Gonzalez</h1>
+                    <p class="subtitle">Desarrolladora Web</p>
+                    <p class="description">Soy una desarrolladora web especializada en frontend apasionada por crear experiencias digitales únicas y efectivas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="conocimientos" class="section">
+            <h2 class="section-title">Mis Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <p>HTML</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt skill-icon"></i>
+                    <p>CSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-js skill-icon"></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt skill-icon"></i>
+                    <p>Git</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTE -->
+        <section class="section quote-section">
+            <blockquote>
+                <p>"La excelencia no es un acto, sino un hábito."</p>
+                <cite>Aristoteles</cite>
+            </blockquote>
+        </section>
+
+        <!--  PROYECTOS  -->
+        <section id="proyectos" class="section">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <article class="project-card">
+                    <img src="./images/PETSHOP.png" alt="Previsualización del Proyecto 1" class="project-image">
+                    <div class="project-info">
+                        <h3>"Landing Page de un PetShop"</h3>
+                        <p> En este proyecto podran ver como realice una landing page de un petshop, con flexbox y un diseño responsivo.</p>
+                        <div class="project-links">
+                            <a href="https://petshopcande.netlify.app" target="_blank" rel="noopener noreferrer" class="button">Ver Demo</a>
+                            <a href="https://github.com/Candegon14/Frontend_ada/blob/main/petshop/index.html" target="_blank" rel="noopener noreferrer" class="button button-secondary">Ver Código</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Proyecto 2 -->
+                <article class="project-card">
+                    <img src="./images/cardseguridad.png" alt="Previsualización del Proyecto 2" class="project-image">
+                    <div class="project-info">
+                        <h3>"Card de seguridad"</h3>
+                        <p>En este proyecto podran ver una card simulando una alerta de seguridad</p>
+                        <div class="project-links">
+                            <a href="https://cardseguridadada.netlify.app" target="_blank" rel="noopener noreferrer" class="button">Ver Demo</a>
+                            <a href="https://github.com/Candegon14/Frontend_ada/blob/main/clase-06/07-proteccion/index.html" target="_blank" rel="noopener noreferrer" class="button button-secondary">Ver Código</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!--  CONTACTO -->
+        <section id="contacto" class="section">
+            <h2 class="section-title">Contáctame</h2>
+            <form class="contact-form" novalidate> 
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required minlength="2" placeholder="Escribe tu nombre">
+                    <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    <span class="error-message"></span> 
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    <span class="error-message"></span>
+                </div>
+                <button type="submit" class="button">Enviar Mensaje</button>
+                <p id="form-success" class="success-message"></p> 
+            </form>
+        </section>
+
+        <!--  FOOTER -->
+        <footer class="footer">
+            <div class="footer-nav">
+                <a href="#hola" class="footer-link">Inicio</a>
+                <a href="#conocimientos" class="footer-link">Conocimientos</a>
+                <a href="#proyectos" class="footer-link">Proyectos</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/Candegon14" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/candela-gonzalez-76a10620b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:gonzalezcandela14@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="email"><i class="fab fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 Candela Gonzalez. Todos los derechos reservados.</p>
+        </footer>
+    </main>
+</body>
+</html>
